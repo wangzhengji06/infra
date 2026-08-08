@@ -28,6 +28,7 @@
       tree
       vim
       git
+      nh
     ];
   };
 

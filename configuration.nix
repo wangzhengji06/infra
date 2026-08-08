@@ -10,6 +10,11 @@
   boot.loader.efi.canTouchEfiVariables = true;
 
 
+  nix.settings.extra-experimental-features = [
+     "nix-command"
+     "flakes"
+  ];
+
   networking.networkmanager.enable = true;
 
   time.timeZone = "Asia/Tokyo";

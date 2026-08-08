@@ -1,0 +1,70 @@
+{ config, lib, pkgs, ... }:
+
+{
+  imports =
+    [
+      ./hardware-configuration.nix
+    ];
+
+  boot.loader.systemd-boot.enable = true;
+  boot.loader.efi.canTouchEfiVariables = true;
+
+
+  networking.networkmanager.enable = true;
+
+  time.timeZone = "Asia/Tokyo";
+
+  users.users.lzabry = {
+    isNormalUser = true;
+    extraGroups = [ "wheel"
+                    "networkmanager"
+    ];
+    packages = with pkgs; [
+      tree
+      vim
+      git
+    ];
+  };
+
+
+  nixpkgs.config.allowUnfree = true;
+
+  programs.hyprland = {
+    enable = true;
+    withUWSM = true;
+    xwayland.enable = true;
+  };
+
+  security.rtkit.enable = true;
+
+  services.pipewire = {
+    enable = true;
+    alsa.enable = true;
+    pulse.enable = true;
+  };
+
+  xdg.portal = {
+    enable = true;
+    extraPortals = with pkgs; [
+      xdg-desktop-portal-hyprland
+    ];
+    config.common = {
+	default = "*";
+    };
+  };
+
+  environment.sessionVariables.NIXOS_OZONE_WL = "1";
+
+  environment.systemPackages = with pkgs; [
+    google-chrome
+    kitty
+  ];
+
+  hardware.bluetooth.enable = true;
+  hardware.bluetooth.powerOnBoot = true;
+
+  
+  system.stateVersion = "26.05";
+
+}
+

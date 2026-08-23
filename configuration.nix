@@ -1,19 +1,20 @@
-{ config, lib, pkgs, ... }:
-
 {
-  imports =
-    [
-      ./hardware-configuration.nix
-			./nixvim.nix
-    ];
+  config,
+  lib,
+  pkgs,
+  ...
+}: {
+  imports = [
+    ./hardware-configuration.nix
+    ./nixvim.nix
+  ];
 
   boot.loader.systemd-boot.enable = true;
   boot.loader.efi.canTouchEfiVariables = true;
 
-
   nix.settings.extra-experimental-features = [
-     "nix-command"
-     "flakes"
+    "nix-command"
+    "flakes"
   ];
 
   networking = {
@@ -25,8 +26,9 @@
 
   users.users.lzabry = {
     isNormalUser = true;
-    extraGroups = [ "wheel"
-                    "networkmanager"
+    extraGroups = [
+      "wheel"
+      "networkmanager"
     ];
     packages = with pkgs; [
       tree
@@ -35,7 +37,6 @@
       nh
     ];
   };
-
 
   nixpkgs.config.allowUnfree = true;
 
@@ -59,7 +60,7 @@
       xdg-desktop-portal-hyprland
     ];
     config.common = {
-	default = "*";
+      default = "*";
     };
   };
 
@@ -77,8 +78,5 @@
   hardware.bluetooth.enable = true;
   hardware.bluetooth.powerOnBoot = true;
 
-  
   system.stateVersion = "26.05";
-
 }
-

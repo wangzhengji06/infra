@@ -1,7 +1,7 @@
 {
 inputs = {
 nixpkgs = { 
-  url = "https://releases.nixos.org/nixos/unstable/nixos-26.11pre1048607.b7c2ada94fe9/nixexprs.tar.xz";
+  url = "https://channels.nixos.org/nixos-unstable/nixexprs.tar.xz";
   flake = false; # only fetching the input, while true would fetch the input and evaluate the flake, inputs will have inputs
 };	
 

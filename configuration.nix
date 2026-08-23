@@ -69,6 +69,10 @@
     kitty
   ];
 
+  virtualisation.vmVariant = {
+    users.users.lzabry.initialPassword = "";
+  };
+
   hardware.bluetooth.enable = true;
   hardware.bluetooth.powerOnBoot = true;
 

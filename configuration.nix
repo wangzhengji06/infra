@@ -15,7 +15,10 @@
      "flakes"
   ];
 
-  networking.networkmanager.enable = true;
+  networking = {
+    networkmanager.enable = true;
+    hostName = "golden";
+  };
 
   time.timeZone = "Asia/Tokyo";
 

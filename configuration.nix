@@ -1,4 +1,5 @@
 {
+  inputs,
   config,
   lib,
   pkgs,
@@ -6,7 +7,6 @@
 }: {
   imports = [
     ./hardware-configuration.nix
-    ./nixvim.nix
     ./home.nix
   ];
 
@@ -32,12 +32,16 @@
       "wheel"
       "networkmanager"
     ];
-    packages = with pkgs; [
-      tree
-      vim
-      git
-      nh
-    ];
+    packages =
+      (with pkgs; [
+        tree
+        vim
+        git
+        nh
+      ])
+      ++ [
+        inputs.self.packages.x86_64-linux.pug
+      ];
   };
 
   nixpkgs.config.allowUnfree = true;

@@ -1,13 +1,10 @@
-{
-  inputs,
-  config,
-  lib,
-  ...
-}: let
+inputs: let
+  lib = import "${inputs.nixpkgs}/lib";
   overlay = import "${inputs.nixvim}/lib/overlay.nix";
   lib' = lib.extend overlay;
-  nixvim = lib'.nixvim.evalNixvim {
-    inherit (config.nixpkgs.hostPlatform) system;
+in
+  lib'.nixvim.evalNixvim {
+    system = "x86_64-linux";
     modules = [
       (nixvimArgs @ {pkgs, ...}: {
         plugins.lspconfig.enable = true;
@@ -72,9 +69,4 @@
         ];
       })
     ];
-  };
-in {
-  users.users.lzabry.packages = [
-    nixvim.config.build.package
-  ];
-}
+  }

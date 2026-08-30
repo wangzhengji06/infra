@@ -22,5 +22,6 @@
       modules = [./configuration.nix];
       specialArgs = {inherit inputs;};
     };
+    packages.x86_64-linux.pug = (import ./nixvim.nix inputs).config.build.package;
   };
 }

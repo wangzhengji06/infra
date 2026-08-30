@@ -75,7 +75,7 @@
     virtualisation = {
       cores = 8;
       memorySize = 4096;
-      qemu.options = ["-device virtio-balloon" "-vga none" "-display gtk,gl=on"];
+      qemu.options = ["-device virtio-balloon" "-vga none" "-display gtk,gl=on" "-monitor none"];
     };
     users.users.lzabry.initialPassword = "";
   };

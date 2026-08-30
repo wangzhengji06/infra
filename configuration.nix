@@ -7,6 +7,7 @@
   imports = [
     ./hardware-configuration.nix
     ./nixvim.nix
+    ./home.nix
   ];
 
   boot.loader.systemd-boot.enable = true;
@@ -26,6 +27,7 @@
 
   users.users.lzabry = {
     isNormalUser = true;
+    shell = config.home-manager.users.lzabry.programs.nushell.package;
     extraGroups = [
       "wheel"
       "networkmanager"

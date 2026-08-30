@@ -8,6 +8,10 @@
       url = "github:nix-community/nixvim";
       flake = false;
     };
+    home-manager = {
+      url = "github:nix-community/home-manager";
+      flake = false;
+    };
   };
 
   outputs = inputs: let

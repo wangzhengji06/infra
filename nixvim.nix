@@ -24,6 +24,9 @@ in
           };
         };
 
+        clipboard.register = "unnamedplus";
+        clipboard.providers.wl-copy.enable = true;
+
         lsp.keymaps = [
           {
             key = "[d";

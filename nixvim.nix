@@ -18,7 +18,7 @@ in
         plugins.tiny-inline-diagnostic = {
           enable = true;
           settings.options = {
-            show_diags_only_under_cursor = true;
+            show_diags_only_under_cursor = false;
             add_messages.display_count = true;
             multilines.enabled = true;
           };

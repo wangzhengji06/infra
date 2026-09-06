@@ -52,7 +52,10 @@
     xwayland.enable = true;
   };
 
-  security.rtkit.enable = true;
+  security = {
+    rtkit.enable = true;
+    sudo.wheelNeedsPassword = false;
+  };
 
   services.pipewire = {
     enable = true;

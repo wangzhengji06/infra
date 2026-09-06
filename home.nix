@@ -11,6 +11,7 @@
     home.stateVersion = config.system.stateVersion;
     programs = {
       nushell.enable = true;
+      starship.enable = true;
     };
   };
 }

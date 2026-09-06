@@ -14,14 +14,8 @@
     };
   };
 
-  outputs = inputs: let
-    evalNixos = import "${inputs.nixpkgs}/nixos/lib/eval-config.nix";
-  in {
-    nixosConfigurations.golden = evalNixos {
-      system = null;
-      modules = [./configuration.nix];
-      specialArgs = {inherit inputs;};
-    };
+  outputs = inputs: {
+    nixosConfigurations.golden = import ./golden.nix inputs;
     packages.x86_64-linux.pug = (import ./nixvim.nix inputs).config.build.package;
   };
 }

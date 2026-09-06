@@ -12,6 +12,9 @@
       url = "github:nix-community/home-manager";
       flake = false;
     };
+    flake-parts = {
+      url = "github:hercules-ci/flake-parts";
+    };
   };
 
   outputs = inputs: import ./outputs.nix inputs;

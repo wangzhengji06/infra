@@ -13,7 +13,12 @@
     users.lzabry = {
       home.stateVersion = config.system.stateVersion;
       programs = {
-        nushell.enable = true;
+        nushell = {
+          enable = true;
+          extraConfig = ''
+            $env.config.edit_mode = "vi"
+          '';
+        };
         starship.enable = true;
       };
     };

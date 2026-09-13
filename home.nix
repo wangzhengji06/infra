@@ -15,6 +15,7 @@
         git = {
           enable = true;
           settings = {
+            merge.conflictstyle = "zdiff3";
             user = {
               email = "wangzhengji06@gmail.com";
               name = "wangzhengji06";

@@ -8,6 +8,7 @@
   ];
 
   home-manager = {
+    useGlobalPkgs = true;
     backupFileExtension = "backup";
     users.lzabry = {pkgs, ...}: {
       fonts.fontconfig.enable = true;

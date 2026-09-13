@@ -9,7 +9,6 @@
 
   home-manager = {
     backupFileExtension = "backup";
-    overwriteBackup = true;
     users.lzabry = {
       home.stateVersion = config.system.stateVersion;
       programs = {

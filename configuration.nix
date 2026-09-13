@@ -36,7 +36,6 @@
       (with pkgs; [
         tree
         vim
-        git
         nh
       ])
       ++ [

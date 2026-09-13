@@ -12,6 +12,15 @@
     users.lzabry = {
       home.stateVersion = config.system.stateVersion;
       programs = {
+        git = {
+          enable = true;
+          settings = {
+            user = {
+              email = "wangzhengji06@gmail.com";
+              name = "wangzhengji06";
+            };
+          };
+        };
         nushell = {
           enable = true;
           settings.edit_mode = "vi";

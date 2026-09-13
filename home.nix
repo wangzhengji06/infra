@@ -10,6 +10,7 @@
   home-manager = {
     backupFileExtension = "backup";
     users.lzabry = {
+      fonts.fontconfig.enable = true;
       home.stateVersion = config.system.stateVersion;
       programs = {
         git = {

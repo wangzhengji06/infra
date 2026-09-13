@@ -4,12 +4,27 @@
   config,
   ...
 }: {
-  flake.nixosConfigurations.golden = let
-    evalNixos = import "${inputs.nixpkgs}/nixos/lib/eval-config.nix";
-  in
-    evalNixos {
-      system = null;
-      modules = [
+  options = {
+    nixos.configurations.golden.module = lib.mkOption {
+      type = lib.types.deferredModuleWith {
+        staticModules = [
+          {key = "golden";}
+        ];
+      };
+    };
+  };
+  config = {
+    flake.nixosConfigurations.golden = let
+      evalNixos = import "${inputs.nixpkgs}/nixos/lib/eval-config.nix";
+    in
+      evalNixos {
+        system = null;
+        modules = [config.nixos.configurations.golden.module];
+        specialArgs = {inherit inputs;};
+      };
+    nixos.configurations.golden.module =
+      lib.mkMerge
+      [
         (nixosArgs @ {modulesPath, ...}: {
           imports = [
             (modulesPath + "/installer/scan/not-detected.nix")
@@ -133,6 +148,5 @@
           system.stateVersion = "26.05";
         })
       ];
-      specialArgs = {inherit inputs;};
-    };
+  };
 }

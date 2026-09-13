@@ -9,9 +9,12 @@
 
   home-manager = {
     backupFileExtension = "backup";
-    users.lzabry = {
+    users.lzabry = {pkgs, ...}: {
       fonts.fontconfig.enable = true;
       home.stateVersion = config.system.stateVersion;
+      home.packages = [
+        pkgs.nerd-fonts._0xproto
+      ];
       programs = {
         git = {
           enable = true;
@@ -27,7 +30,10 @@
           enable = true;
           settings.edit_mode = "vi";
         };
-        starship.enable = true;
+        starship = {
+          enable = true;
+          presets = ["nerd-font-symbols"];
+        };
       };
     };
   };

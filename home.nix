@@ -14,9 +14,7 @@
       programs = {
         nushell = {
           enable = true;
-          extraConfig = ''
-            $env.config.edit_mode = "vi"
-          '';
+          settings.edit_mode = "vi";
         };
         starship.enable = true;
       };

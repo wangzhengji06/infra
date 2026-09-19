@@ -13,8 +13,9 @@
     users.lzabry = {pkgs, ...}: {
       fonts.fontconfig.enable = true;
       home.stateVersion = config.system.stateVersion;
-      home.packages = [
-        pkgs.nerd-fonts._0xproto
+      home.packages = with pkgs; [
+        nerd-fonts._0xproto
+        nix-diff
       ];
       programs = {
         git = {

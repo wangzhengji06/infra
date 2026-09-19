@@ -27,6 +27,10 @@
             };
           };
         };
+        mergiraf = {
+          enable = true;
+          enableGitIntegration = true;
+        };
         nushell = {
           enable = true;
           settings.edit_mode = "vi";

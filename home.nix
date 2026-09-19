@@ -35,6 +35,7 @@
           enable = true;
           settings.edit_mode = "vi";
         };
+        carapace.enable = true;
         starship = {
           enable = true;
           presets = ["nerd-font-symbols"];

@@ -32,6 +32,10 @@ in {
             clipboard.register = "unnamedplus";
             clipboard.providers.wl-copy.enable = true;
 
+            opts = {
+              number = true;
+            };
+
             lsp.keymaps = [
               {
                 key = "[d";

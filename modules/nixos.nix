@@ -25,7 +25,6 @@
       evalNixos {
         system = null;
         modules = [module];
-        specialArgs = {inherit inputs;};
       }
   );
 }

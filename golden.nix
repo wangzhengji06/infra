@@ -6,10 +6,10 @@
 }: {
   options = {
     nixos.configurations.golden.module = lib.mkOption {
-      type = lib.types.deferredModuleWith {
-        staticModules = [
-          {key = "golden";}
-        ];
+      type = lib.types.deferredModule;
+      apply = module: {
+        key = "golden";
+        imports = [module];
       };
     };
   };

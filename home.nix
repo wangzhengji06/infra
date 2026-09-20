@@ -1,6 +1,7 @@
 {
   inputs,
   config,
+  lib,
   ...
 }: {
   imports = [
@@ -21,7 +22,7 @@
         git = {
           enable = true;
           settings = {
-            merge.conflictStyle = "zdiff3";
+            merge.conflictStyle = lib.mkForce "zdiff3";
             user = {
               email = "wangzhengji06@gmail.com";
               name = "wangzhengji06";

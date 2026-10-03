@@ -54,6 +54,11 @@ in {
                 '';
               }
               {
+                key = "<leader>ca";
+                lspBufAction = "code_action";
+                options.desc = "Code action";
+              }
+              {
                 key = "<leader>de";
                 action = "<cmd>TinyInlineDiag enable<cr>";
                 options.desc = "Enable diagnostics";

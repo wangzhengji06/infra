@@ -9,7 +9,7 @@
 in {
   nixos.modules.base = {
     users.users.lzabry = {
-      packages = lib.mkAfter [
+      packages = [
         config.flake.packages.x86_64-linux.pug
       ];
     };

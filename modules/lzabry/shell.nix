@@ -1,10 +1,10 @@
-{lib, ...}: {
+{
   nixos.modules.base = nixosArgs @ {pkgs, ...}: {
     users.users.lzabry = {
       shell = nixosArgs.config.home-manager.users.lzabry.programs.nushell.package;
-      packages = lib.mkBefore (with pkgs; [
+      packages = with pkgs; [
         tree
-      ]);
+      ];
     };
 
     home-manager.users.lzabry = {

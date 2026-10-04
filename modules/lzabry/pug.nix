@@ -1,4 +1,5 @@
 {
+  config,
   inputs,
   lib,
   ...
@@ -6,6 +7,14 @@
   overlay = import "${inputs.nixvim}/lib/overlay.nix";
   lib' = lib.extend overlay;
 in {
+  nixos.modules.base = {
+    users.users.lzabry = {
+      packages = lib.mkAfter [
+        config.flake.packages.x86_64-linux.pug
+      ];
+    };
+  };
+
   flake.packages.x86_64-linux.pug =
     (
       lib'.nixvim.evalNixvim {

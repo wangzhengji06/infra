@@ -33,6 +33,10 @@
             enable = true;
             enableGitIntegration = true;
           };
+          difftastic = {
+            enable = true;
+            git.enable = true;
+          };
           nushell = {
             enable = true;
             settings.edit_mode = "vi";

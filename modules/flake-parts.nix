@@ -6,4 +6,6 @@
       overlays = [];
     };
   };
+
+  debug = true;
 }

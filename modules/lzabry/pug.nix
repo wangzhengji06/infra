@@ -51,6 +51,8 @@ in {
 
             plugins.treesitter.highlight.enable = true;
 
+            plugins.which-key.enable = true;
+
             clipboard.register = "unnamedplus";
             clipboard.providers.wl-copy.enable = true;
 

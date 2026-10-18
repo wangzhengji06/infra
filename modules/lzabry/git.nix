@@ -5,6 +5,7 @@
         git = {
           enable = true;
           settings = {
+            alias.clone-bare-with-refspec = "clone --bare --config remote.origin.fetch=+refs/heads/*:refs/remotes/origin/*";
             merge.conflictStyle = lib.mkForce "zdiff3";
             user = {
               email = "wangzhengji06@gmail.com";

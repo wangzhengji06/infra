@@ -1,5 +1,21 @@
 {
   "nodes": {
+    "files": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1792176909,
+        "narHash": "sha256-PjiXDkVOwKSbXgWVBhNhOF0prZz38QJ/zWV2o23kQmg=",
+        "owner": "mightyiam",
+        "repo": "files",
+        "rev": "531e595007959ebac1311a01e0199fe89741e1e8",
+        "type": "github"
+      },
+      "original": {
+        "owner": "mightyiam",
+        "repo": "files",
+        "type": "github"
+      }
+    },
     "flake-parts": {
       "inputs": {
         "nixpkgs-lib": "nixpkgs-lib"
@@ -97,6 +113,7 @@
     },
     "root": {
       "inputs": {
+        "files": "files",
         "flake-parts": "flake-parts",
         "home-manager": "home-manager",
         "import-tree": "import-tree",

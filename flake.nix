@@ -15,6 +15,10 @@
     flake-parts = {
       url = "github:hercules-ci/flake-parts";
     };
+    files = {
+      url = "github:mightyiam/files";
+      flake = false;
+    };
     import-tree = {
       url = "github:denful/import-tree";
       flake = false;

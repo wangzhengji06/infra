@@ -49,7 +49,10 @@
     };
   };
 
-  config.flake.nixosConfigurations = lib.flip lib.mapAttrs config.nixos.configurations (
-    name: {configuration, ...}: configuration
-  );
+  config = {
+    flake.nixosConfigurations = lib.flip lib.mapAttrs config.nixos.configurations (
+      name: {configuration, ...}: configuration
+    );
+    git.ignore = ["*.qcow2"];
+  };
 }

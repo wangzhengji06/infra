@@ -7,4 +7,5 @@
     ];
     nix.package = pkgs.nixVersions.latest;
   };
+  git.ignore = ["/result*"];
 }

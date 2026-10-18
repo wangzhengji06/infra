@@ -4,6 +4,7 @@
   lib,
   ...
 }: {
+  imports = ["${inputs.files}/flake-module.nix"];
   systems =
     lib.flip lib.mapAttrsToList config.nixos.configurations
     (name: {configuration, ...}: configuration.pkgs.stdenv.hostPlatform.system);
@@ -14,6 +15,8 @@
       inherit system;
       overlays = [];
     };
+
+    files.writer.app = true;
   };
 
   debug = true;

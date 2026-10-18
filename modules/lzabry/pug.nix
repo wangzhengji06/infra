@@ -47,6 +47,10 @@ in {
               };
             };
 
+            plugins.treesitter.enable = true;
+
+            plugins.treesitter.highlight.enable = true;
+
             clipboard.register = "unnamedplus";
             clipboard.providers.wl-copy.enable = true;
 

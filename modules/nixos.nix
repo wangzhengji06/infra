@@ -50,9 +50,19 @@
   };
 
   config = {
-    flake.nixosConfigurations = lib.flip lib.mapAttrs config.nixos.configurations (
-      name: {configuration, ...}: configuration
-    );
+    flake = {
+      checks =
+        config.nixos.configurations
+        |> lib.mapAttrsToList
+        (name: {configuration, ...}: {
+          ${configuration.pkgs.stdenv.hostPlatform.system}."nixosConfiguration:${name}" = configuration.config.system.build.toplevel;
+        })
+        |> lib.mkMerge;
+
+      nixosConfigurations = lib.flip lib.mapAttrs config.nixos.configurations (
+        name: {configuration, ...}: configuration
+      );
+    };
     git.ignore = ["*.qcow2"];
   };
 }

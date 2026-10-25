@@ -13,7 +13,7 @@
 
     plugins.treesitter.highlight.enable = true;
 
-    lsp.keymaps = lib.mkOrder 2 [
+    lsp.keymaps = [
       {
         key = "<leader>ca";
         lspBufAction = "code_action";

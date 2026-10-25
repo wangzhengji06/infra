@@ -1,4 +1,7 @@
 {
+  nixConfig = {
+    abort-on-warn = true;
+  };
   inputs = {
     nixpkgs = {
       url = "https://channels.nixos.org/nixos-unstable/nixexprs.tar.xz";

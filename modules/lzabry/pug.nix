@@ -24,17 +24,17 @@ in {
       };
     };
 
-    flake = {
-      packages.x86_64-linux.pug =
+    perSystem = perSystemArgs @ {system, ...}: {
+      packages.pug =
         (
           lib'.nixvim.evalNixvim {
-            system = "x86_64-linux";
+            inherit system;
             modules = [config.pug.module];
           }
         ).config.build.package;
 
-      checks.x86_64-linux.pug =
-        config.flake.packages.x86_64-linux.pug;
+      checks.pug =
+        perSystemArgs.config.packages.pug;
     };
   };
 }

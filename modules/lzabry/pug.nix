@@ -26,16 +26,20 @@ in {
     };
 
     perSystem = perSystemArgs @ {system, ...}: {
-      packages.pug =
-        (
-          lib'.nixvim.evalNixvim {
-            inherit system;
-            modules = [config.pug.module];
-          }
-        ).config.build.package;
+      options.pug.configuration = lib.mkOption {
+        type = lib.types.attrs;
+        readOnly = true;
+        default = lib'.nixvim.evalNixvim {
+          inherit system;
+          modules = [config.pug.module];
+        };
+      };
+      config = {
+        packages.pug = perSystemArgs.config.pug.configuration.config.build.package;
 
-      checks.pug =
-        perSystemArgs.config.packages.pug;
+        checks.pug =
+          perSystemArgs.config.packages.pug;
+      };
     };
   };
 }

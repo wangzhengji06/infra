@@ -26,6 +26,10 @@
       url = "github:denful/import-tree";
       flake = false;
     };
+    treefmt-nix = {
+      url = "github:numtide/treefmt-nix";
+      flake = false;
+    };
   };
 
   outputs = inputs: import ./outputs.nix inputs;

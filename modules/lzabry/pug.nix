@@ -2,6 +2,7 @@
   config,
   inputs,
   lib,
+  withSystem,
   ...
 }: let
   overlay = import "${inputs.nixvim}/lib/overlay.nix";
@@ -16,10 +17,10 @@ in {
   };
 
   config = {
-    nixos.modules.base = {
+    nixos.modules.base = {pkgs, ...}: {
       users.users.lzabry = {
         packages = [
-          config.flake.packages.x86_64-linux.pug
+          (withSystem pkgs.stdenv.system (perSystemArgs: perSystemArgs.config.packages.pug))
         ];
       };
     };

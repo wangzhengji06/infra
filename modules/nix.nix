@@ -6,6 +6,7 @@
       "pipe-operators"
     ];
     nix.package = pkgs.nixVersions.latest;
+    nix.nixPath = ["nixpkgs=${pkgs.path}"];
   };
   git.ignore = ["/result*"];
 }

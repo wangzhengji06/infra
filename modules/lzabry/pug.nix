@@ -25,13 +25,15 @@ in {
       };
     };
 
-    perSystem = perSystemArgs @ {system, ...}: {
+    perSystem = perSystemArgs @ {pkgs, ...}: {
       options.pug.configuration = lib.mkOption {
         type = lib.types.attrs;
         readOnly = true;
         default = lib'.nixvim.evalNixvim {
-          inherit system;
-          modules = [config.pug.module];
+          modules = [
+            {nixpkgs = {inherit pkgs;};}
+            config.pug.module
+          ];
         };
       };
       config = {

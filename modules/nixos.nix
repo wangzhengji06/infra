@@ -12,7 +12,10 @@
             module = lib.mkOption {
               type = lib.types.deferredModuleWith {
                 staticModules = [
-                  {networking.hostName = lib.mkDefault name;}
+                  {
+                    networking.hostName = lib.mkDefault name;
+                    nixpkgs.hostPlatform = configurationArgs.config.hardware.system;
+                  }
                 ];
               };
             };
@@ -26,6 +29,9 @@
                   system = null;
                   modules = [configurationArgs.config.module];
                 };
+            };
+            hardware.system = lib.mkOption {
+              type = lib.types.str;
             };
           };
         }
@@ -54,8 +60,12 @@
       checks =
         config.nixos.configurations
         |> lib.mapAttrsToList
-        (name: {configuration, ...}: {
-          ${configuration.pkgs.stdenv.hostPlatform.system}."nixosConfiguration:${name}" = configuration.config.system.build.toplevel;
+        (name: {
+          configuration,
+          hardware,
+          ...
+        }: {
+          ${hardware.system}."nixosConfiguration:${name}" = configuration.config.system.build.toplevel;
         })
         |> lib.mkMerge;
 

@@ -30,7 +30,6 @@
       {device = "/dev/mapper/vg0-swap";}
     ];
 
-    nixpkgs.hostPlatform = lib.mkDefault "x86_64-linux";
     hardware.cpu.intel.updateMicrocode = lib.mkDefault nixosArgs.config.hardware.enableRedistributableFirmware;
   };
 }

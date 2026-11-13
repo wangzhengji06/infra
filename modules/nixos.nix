@@ -2,6 +2,7 @@
   lib,
   inputs,
   config,
+  withSystem,
   ...
 }: {
   options.nixos = {
@@ -14,7 +15,7 @@
                 staticModules = [
                   {
                     networking.hostName = lib.mkDefault name;
-                    nixpkgs.hostPlatform = configurationArgs.config.hardware.system;
+                    nixpkgs.pkgs = withSystem configurationArgs.config.hardware.system (perSystemArgs: perSystemArgs.pkgs);
                   }
                 ];
               };

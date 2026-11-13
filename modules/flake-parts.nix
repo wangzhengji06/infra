@@ -7,11 +7,11 @@
   imports = ["${inputs.files}/flake-module.nix"];
   systems =
     lib.flip lib.mapAttrsToList config.nixos.configurations
-    (name: {configuration, ...}: configuration.pkgs.stdenv.hostPlatform.system);
+    (name: {hardware, ...}: hardware.system);
 
   perSystem = {system, ...}: {
     _module.args.pkgs = import inputs.nixpkgs {
-      config = {};
+      config = {allowUnfree = true;};
       inherit system;
       overlays = [];
     };

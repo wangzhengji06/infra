@@ -5,4 +5,5 @@
       kitty
     ];
   };
+  perSystem.nixpkgs.config.allowUnfreePackages = ["google-chrome"];
 }

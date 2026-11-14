@@ -1,17 +1,17 @@
 {lib, ...}: {
   pug.module = {pkgs, ...}: {
-    plugins.lspconfig.enable = true;
-    plugins.lsp-format.enable = true;
+    plugins = {
+      lspconfig.enable = true;
+      treesitter.enable = true;
+      treesitter.highlight.enable = true;
+    };
+
     lsp.servers.nixd = {
       enable = true;
       config = {
         settings.nixd.formatting.command = [(lib.getExe pkgs.alejandra)];
       };
     };
-
-    plugins.treesitter.enable = true;
-
-    plugins.treesitter.highlight.enable = true;
 
     lsp.keymaps = [
       {

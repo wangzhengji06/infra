@@ -21,6 +21,7 @@
     };
     options.nixpkgs.config.allowUnfreePackages = lib.mkOption {
       type = lib.types.listOf lib.types.str;
+      default = [];
     };
   };
 

@@ -1,9 +1,8 @@
 {
   nixos.modules.pc = {pkgs, ...}: {
     environment.systemPackages = with pkgs; [
-      google-chrome
+      ungoogled-chromium
       kitty
     ];
   };
-  perSystem.nixpkgs.config.allowUnfreePackages = ["google-chrome"];
 }

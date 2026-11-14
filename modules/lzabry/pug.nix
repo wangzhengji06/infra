@@ -2,7 +2,6 @@
   config,
   inputs,
   lib,
-  withSystem,
   ...
 }: let
   overlay = import "${inputs.nixvim}/lib/overlay.nix";
@@ -20,28 +19,24 @@ in {
     nixos.modules.base = {pkgs, ...}: {
       users.users.lzabry = {
         packages = [
-          (withSystem pkgs.stdenv.system (perSystemArgs: perSystemArgs.config.packages.pug))
+          pkgs.pug.config.build.package
         ];
       };
     };
 
-    perSystem = perSystemArgs @ {pkgs, ...}: {
-      options.pug.configuration = lib.mkOption {
-        type = lib.types.attrs;
-        readOnly = true;
-        default = lib'.nixvim.evalNixvim {
-          modules = [
-            {nixpkgs = {inherit pkgs;};}
-            config.pug.module
-          ];
-        };
-      };
-      config = {
-        packages.pug = perSystemArgs.config.pug.configuration.config.build.package;
-
-        checks.pug =
-          perSystemArgs.config.packages.pug;
-      };
+    perSystem = {pkgs, ...}: {
+      nixpkgs.overlays = [
+        (final: prev: {
+          pug = lib'.nixvim.evalNixvim {
+            modules = [
+              {nixpkgs.pkgs = final;}
+              config.pug.module
+            ];
+          };
+        })
+      ];
+      packages.pug = pkgs.pug.config.build.package;
+      checks.pug = pkgs.pug.config.build.package;
     };
   };
 }

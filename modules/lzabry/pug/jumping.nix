@@ -1,0 +1,46 @@
+{
+  pug.module = nixvimArgs @ {pkgs, ...}: let
+    inherit (nixvimArgs.lib) nixvim;
+  in {
+    plugins.flash.enable = true;
+
+    extraPlugins = [pkgs.vimPlugins.refjump-nvim];
+
+    extraConfigLua = ''
+      require('refjump').setup()
+    '';
+
+    keymaps = [
+      {
+        key = "s";
+        mode = ["n" "x" "o"];
+        action = nixvim.mkRaw ''function() require("flash").jump() end'';
+        options.desc = "Flash";
+      }
+      {
+        key = "S";
+        mode = ["n" "x" "o"];
+        action = nixvim.mkRaw ''function() require("flash").treesitter() end'';
+        options.desc = "Flash Treesitter";
+      }
+      {
+        key = "r";
+        mode = "o";
+        action = nixvim.mkRaw ''function() require("flash").remote() end'';
+        options.desc = "Remote Flash";
+      }
+      {
+        key = "R";
+        mode = ["o" "x"];
+        action = nixvim.mkRaw ''function() require("flash").treesitter_search() end'';
+        options.desc = "Treesitter search";
+      }
+      {
+        key = "<c-s>";
+        mode = "c";
+        action = nixvim.mkRaw ''function() require("flash").toggle() end'';
+        options.desc = "Toggle Flash search";
+      }
+    ];
+  };
+}

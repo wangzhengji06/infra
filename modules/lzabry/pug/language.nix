@@ -15,6 +15,12 @@
 
     lsp.keymaps = [
       {
+        key = "gd";
+        mode = "n";
+        lspBufAction = "definition";
+        options.desc = "Go to definition";
+      }
+      {
         key = "<leader>ca";
         lspBufAction = "code_action";
         options.desc = "Code action";

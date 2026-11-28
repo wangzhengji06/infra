@@ -1,9 +1,7 @@
 {
-  nixos.modules.pc = {
-    home-manager.users.lzabry = {pkgs, ...}: {
-      home.packages = with pkgs; [
-        nerd-fonts._0xproto
-      ];
-    };
+  users.lzabry.home.base = {pkgs, ...}: {
+    home.packages = with pkgs; [
+      nerd-fonts._0xproto
+    ];
   };
 }

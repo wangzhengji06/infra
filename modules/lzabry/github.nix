@@ -1,11 +1,9 @@
 {
-  nixos.modules.pc = {
-    home-manager.users.lzabry = {
-      programs = {
-        gh = {
-          enable = true;
-          settings.git_protocol = "ssh";
-        };
+  users.lzabry.home.base = {
+    programs = {
+      gh = {
+        enable = true;
+        settings.git_protocol = "ssh";
       };
     };
   };

@@ -1,10 +1,7 @@
 {
-  nixos.modules.base = nixosArgs @ {pkgs, ...}: {
+  nixos.modules.base = nixosArgs: {
     users.users.lzabry = {
       shell = nixosArgs.config.home-manager.users.lzabry.programs.nushell.package;
-      packages = with pkgs; [
-        tree
-      ];
     };
 
     home-manager.users.lzabry = {

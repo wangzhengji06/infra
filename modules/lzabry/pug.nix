@@ -24,6 +24,10 @@ in {
       };
     };
 
+    users.lzabry.home.base = {pkgs, ...}: {
+      home.sessionVariables.EDITOR = lib.getExe pkgs.pug.config.build.package;
+    };
+
     perSystem = {pkgs, ...}: {
       nixpkgs.overlays = [
         (final: prev: {

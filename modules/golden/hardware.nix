@@ -10,26 +10,6 @@
     boot.kernelModules = ["kvm-intel"];
     boot.extraModulePackages = [];
 
-    fileSystems."/" = {
-      device = "/dev/mapper/vg0-root";
-      fsType = "ext4";
-    };
-
-    fileSystems."/home" = {
-      device = "/dev/mapper/vg0-home";
-      fsType = "ext4";
-    };
-
-    fileSystems."/boot" = {
-      device = "/dev/disk/by-uuid/6621-9E65";
-      fsType = "vfat";
-      options = ["fmask=0022" "dmask=0022"];
-    };
-
-    swapDevices = [
-      {device = "/dev/mapper/vg0-swap";}
-    ];
-
     hardware.cpu.intel.updateMicrocode = lib.mkDefault nixosArgs.config.hardware.enableRedistributableFirmware;
   };
 }

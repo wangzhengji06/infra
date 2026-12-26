@@ -8,17 +8,11 @@
       lib.mkMerge
       [
         config.nixos.modules.pc
-        ({pkgs, ...}: {
+        {
           boot.loader.systemd-boot.enable = true;
           boot.loader.efi.canTouchEfiVariables = true;
 
           time.timeZone = "Asia/Tokyo";
-
-          users.users.lzabry = {
-            packages = with pkgs; [
-              vim
-            ];
-          };
 
           system.stateVersion = "26.05";
 
@@ -41,7 +35,7 @@
           swapDevices = [
             {device = "/dev/mapper/vg0-swap";}
           ];
-        })
+        }
       ];
     facter.reportPath = ./golden.facter.json;
   };

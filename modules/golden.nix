@@ -22,8 +22,6 @@
 
           system.stateVersion = "26.05";
 
-          hardware.facter.reportPath = ./golden.facter.json;
-
           fileSystems = {
             "/" = {
               device = "/dev/mapper/vg0-root";
@@ -45,6 +43,6 @@
           ];
         })
       ];
-    hardware.system = "x86_64-linux";
+    facter.reportPath = ./golden.facter.json;
   };
 }

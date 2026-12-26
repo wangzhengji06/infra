@@ -7,7 +7,7 @@
   imports = ["${inputs.files}/flake-module.nix"];
   systems =
     lib.flip lib.mapAttrsToList config.nixos.configurations
-    (name: {hardware, ...}: hardware.system);
+    (name: {facter, ...}: facter.report.system);
 
   perSystem = {
     pkgs,

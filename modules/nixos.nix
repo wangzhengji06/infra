@@ -15,7 +15,8 @@
                 staticModules = [
                   {
                     networking.hostName = lib.mkDefault name;
-                    nixpkgs.pkgs = withSystem configurationArgs.config.hardware.system (perSystemArgs: perSystemArgs.pkgs);
+                    nixpkgs.pkgs = withSystem configurationArgs.config.facter.report.system (perSystemArgs: perSystemArgs.pkgs);
+                    hardware.facter = {inherit (configurationArgs.config.facter) report;};
                   }
                 ];
               };
@@ -31,8 +32,16 @@
                   modules = [configurationArgs.config.module];
                 };
             };
-            hardware.system = lib.mkOption {
-              type = lib.types.str;
+
+            facter = {
+              reportPath = lib.mkOption {
+                type = lib.types.path;
+              };
+              report = lib.mkOption {
+                type = lib.types.attrs;
+                readOnly = true;
+                default = lib.fromJSON (lib.readFile configurationArgs.config.facter.reportPath);
+              };
             };
           };
         }
@@ -63,10 +72,10 @@
         |> lib.mapAttrsToList
         (name: {
           configuration,
-          hardware,
+          facter,
           ...
         }: {
-          ${hardware.system}."nixosConfiguration:${name}" = configuration.config.system.build.toplevel;
+          ${facter.report.system}."nixosConfiguration:${name}" = configuration.config.system.build.toplevel;
         })
         |> lib.mkMerge;
 

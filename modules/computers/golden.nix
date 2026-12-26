@@ -9,8 +9,10 @@
       [
         config.nixos.modules.pc
         {
-          boot.loader.systemd-boot.enable = true;
-          boot.loader.efi.canTouchEfiVariables = true;
+          boot.loader = {
+            systemd-boot.enable = true;
+            efi.canTouchEfiVariables = true;
+          };
 
           time.timeZone = "Asia/Tokyo";
 

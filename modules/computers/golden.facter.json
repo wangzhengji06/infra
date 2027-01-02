@@ -27,8 +27,6 @@
     },
     "bluetooth": [
       {
-        "index": 43,
-        "attached_to": 41,
         "class_list": ["usb", "bluetooth"],
         "bus_type": {
           "hex": "0086",
@@ -58,18 +56,6 @@
           "value": 0
         },
         "model": "Bluetooth Device",
-        "sysfs_id": "/devices/pci0000:00/0000:00:14.0/usb3/3-10/3-10:1.0",
-        "sysfs_bus_id": "3-10:1.0",
-        "resources": [
-          {
-            "type": "baud",
-            "speed": 12000000,
-            "bits": 0,
-            "stop_bits": 0,
-            "parity": 0,
-            "handshake": 0
-          }
-        ],
         "detail": {
           "device_class": {
             "hex": "00e0",
@@ -96,16 +82,9 @@
           "interface_number": 0,
           "interface_alternate_setting": 0
         },
-        "hotplug": "usb",
-        "driver": "btusb",
-        "driver_module": "btusb",
-        "drivers": ["btusb"],
-        "driver_modules": ["btusb"],
-        "module_alias": "usb:v8087p0026d0002dcE0dsc01dp01icE0isc01ip01in00"
+        "hotplug": "usb"
       },
       {
-        "index": 49,
-        "attached_to": 41,
         "class_list": ["usb", "bluetooth"],
         "bus_type": {
           "hex": "0086",
@@ -135,18 +114,6 @@
           "value": 0
         },
         "model": "Bluetooth Device",
-        "sysfs_id": "/devices/pci0000:00/0000:00:14.0/usb3/3-10/3-10:1.1",
-        "sysfs_bus_id": "3-10:1.1",
-        "resources": [
-          {
-            "type": "baud",
-            "speed": 12000000,
-            "bits": 0,
-            "stop_bits": 0,
-            "parity": 0,
-            "handshake": 0
-          }
-        ],
         "detail": {
           "device_class": {
             "hex": "00e0",
@@ -173,18 +140,11 @@
           "interface_number": 1,
           "interface_alternate_setting": 0
         },
-        "hotplug": "usb",
-        "driver": "btusb",
-        "driver_module": "btusb",
-        "drivers": ["btusb"],
-        "driver_modules": ["btusb"],
-        "module_alias": "usb:v8087p0026d0002dcE0dsc01dp01icE0isc01ip01in01"
+        "hotplug": "usb"
       }
     ],
     "bridge": [
       {
-        "index": 17,
-        "attached_to": 0,
         "class_list": ["pci", "bridge"],
         "bus_type": {
           "hex": "0004",
@@ -227,21 +187,15 @@
           "value": 32
         },
         "model": "Intel ISA bridge",
-        "sysfs_id": "/devices/pci0000:00/0000:00:1f.0",
-        "sysfs_bus_id": "0000:00:1f.0",
-        "sysfs_iommu_group_id": 14,
         "detail": {
           "function": 0,
           "command": 1031,
           "header_type": 0,
           "secondary_bus": 0,
           "prog_if": 0
-        },
-        "module_alias": "pci:v00008086d0000A082sv000017AAsd000022D5bc06sc01i00"
+        }
       },
       {
-        "index": 18,
-        "attached_to": 0,
         "class_list": ["pci", "bridge"],
         "bus_type": {
           "hex": "0004",
@@ -289,25 +243,15 @@
           "value": 1
         },
         "model": "Intel PCI bridge",
-        "sysfs_id": "/devices/pci0000:00/0000:00:07.2",
-        "sysfs_bus_id": "0000:00:07.2",
-        "sysfs_iommu_group_id": 0,
         "detail": {
           "function": 2,
           "command": 1031,
           "header_type": 1,
           "secondary_bus": 80,
           "prog_if": 0
-        },
-        "driver": "pcieport",
-        "driver_module": "pcieportdrv",
-        "drivers": ["pcieport"],
-        "driver_modules": ["pcieportdrv"],
-        "module_alias": "pci:v00008086d00009A27sv000017AAsd000022D5bc06sc04i00"
+        }
       },
       {
-        "index": 22,
-        "attached_to": 0,
         "class_list": ["pci", "bridge"],
         "bus_type": {
           "hex": "0004",
@@ -355,25 +299,15 @@
           "value": 1
         },
         "model": "Intel PCI bridge",
-        "sysfs_id": "/devices/pci0000:00/0000:00:07.0",
-        "sysfs_bus_id": "0000:00:07.0",
-        "sysfs_iommu_group_id": 1,
         "detail": {
           "function": 0,
           "command": 1031,
           "header_type": 1,
           "secondary_bus": 32,
           "prog_if": 0
-        },
-        "driver": "pcieport",
-        "driver_module": "pcieportdrv",
-        "drivers": ["pcieport"],
-        "driver_modules": ["pcieportdrv"],
-        "module_alias": "pci:v00008086d00009A25sv000017AAsd000022D5bc06sc04i00"
+        }
       },
       {
-        "index": 26,
-        "attached_to": 0,
         "class_list": ["pci", "bridge"],
         "bus_type": {
           "hex": "0004",
@@ -416,21 +350,15 @@
           "value": 1
         },
         "model": "Intel Host bridge",
-        "sysfs_id": "/devices/pci0000:00/0000:00:00.0",
-        "sysfs_bus_id": "0000:00:00.0",
-        "sysfs_iommu_group_id": 3,
         "detail": {
           "function": 0,
           "command": 6,
           "header_type": 0,
           "secondary_bus": 0,
           "prog_if": 0
-        },
-        "module_alias": "pci:v00008086d00009A14sv000017AAsd000022D5bc06sc00i00"
+        }
       },
       {
-        "index": 29,
-        "attached_to": 0,
         "class_list": ["pci", "bridge"],
         "bus_type": {
           "hex": "0004",
@@ -478,27 +406,17 @@
           "value": 1
         },
         "model": "Intel PCI bridge",
-        "sysfs_id": "/devices/pci0000:00/0000:00:06.0",
-        "sysfs_bus_id": "0000:00:06.0",
-        "sysfs_iommu_group_id": 5,
         "detail": {
           "function": 0,
           "command": 1031,
           "header_type": 1,
           "secondary_bus": 4,
           "prog_if": 0
-        },
-        "driver": "pcieport",
-        "driver_module": "pcieportdrv",
-        "drivers": ["pcieport"],
-        "driver_modules": ["pcieportdrv"],
-        "module_alias": "pci:v00008086d00009A09sv000017AAsd000022D5bc06sc04i00"
+        }
       }
     ],
     "camera": [
       {
-        "index": 40,
-        "attached_to": 41,
         "class_list": ["camera", "usb"],
         "bus_type": {
           "hex": "0086",
@@ -531,18 +449,6 @@
         },
         "serial": "0001",
         "model": "Chicony Electronics Integrated Camera",
-        "sysfs_id": "/devices/pci0000:00/0000:00:14.0/usb3/3-4/3-4:1.2",
-        "sysfs_bus_id": "3-4:1.2",
-        "resources": [
-          {
-            "type": "baud",
-            "speed": 480000000,
-            "bits": 0,
-            "stop_bits": 0,
-            "parity": 0,
-            "handshake": 0
-          }
-        ],
         "detail": {
           "device_class": {
             "hex": "00ef",
@@ -584,16 +490,9 @@
             "first_interface": 2
           }
         },
-        "hotplug": "usb",
-        "driver": "uvcvideo",
-        "driver_module": "uvcvideo",
-        "drivers": ["uvcvideo"],
-        "driver_modules": ["uvcvideo"],
-        "module_alias": "usb:v04F2pB6EAd6218dcEFdsc02dp01ic0Eisc01ip01in02"
+        "hotplug": "usb"
       },
       {
-        "index": 42,
-        "attached_to": 41,
         "class_list": ["camera", "usb"],
         "bus_type": {
           "hex": "0086",
@@ -626,18 +525,6 @@
         },
         "serial": "0001",
         "model": "Chicony Electronics Integrated Camera",
-        "sysfs_id": "/devices/pci0000:00/0000:00:14.0/usb3/3-4/3-4:1.0",
-        "sysfs_bus_id": "3-4:1.0",
-        "resources": [
-          {
-            "type": "baud",
-            "speed": 480000000,
-            "bits": 0,
-            "stop_bits": 0,
-            "parity": 0,
-            "handshake": 0
-          }
-        ],
         "detail": {
           "device_class": {
             "hex": "00ef",
@@ -679,16 +566,9 @@
             "first_interface": 0
           }
         },
-        "hotplug": "usb",
-        "driver": "uvcvideo",
-        "driver_module": "uvcvideo",
-        "drivers": ["uvcvideo"],
-        "driver_modules": ["uvcvideo"],
-        "module_alias": "usb:v04F2pB6EAd6218dcEFdsc02dp01ic0Eisc01ip00in00"
+        "hotplug": "usb"
       },
       {
-        "index": 46,
-        "attached_to": 41,
         "class_list": ["camera", "usb"],
         "bus_type": {
           "hex": "0086",
@@ -721,18 +601,6 @@
         },
         "serial": "0001",
         "model": "Chicony Electronics Integrated Camera",
-        "sysfs_id": "/devices/pci0000:00/0000:00:14.0/usb3/3-4/3-4:1.3",
-        "sysfs_bus_id": "3-4:1.3",
-        "resources": [
-          {
-            "type": "baud",
-            "speed": 480000000,
-            "bits": 0,
-            "stop_bits": 0,
-            "parity": 0,
-            "handshake": 0
-          }
-        ],
         "detail": {
           "device_class": {
             "hex": "00ef",
@@ -774,16 +642,9 @@
             "first_interface": 2
           }
         },
-        "hotplug": "usb",
-        "driver": "uvcvideo",
-        "driver_module": "uvcvideo",
-        "drivers": ["uvcvideo"],
-        "driver_modules": ["uvcvideo"],
-        "module_alias": "usb:v04F2pB6EAd6218dcEFdsc02dp01ic0Eisc02ip01in03"
+        "hotplug": "usb"
       },
       {
-        "index": 48,
-        "attached_to": 41,
         "class_list": ["camera", "usb"],
         "bus_type": {
           "hex": "0086",
@@ -816,18 +677,6 @@
         },
         "serial": "0001",
         "model": "Chicony Electronics Integrated Camera",
-        "sysfs_id": "/devices/pci0000:00/0000:00:14.0/usb3/3-4/3-4:1.1",
-        "sysfs_bus_id": "3-4:1.1",
-        "resources": [
-          {
-            "type": "baud",
-            "speed": 480000000,
-            "bits": 0,
-            "stop_bits": 0,
-            "parity": 0,
-            "handshake": 0
-          }
-        ],
         "detail": {
           "device_class": {
             "hex": "00ef",
@@ -869,12 +718,7 @@
             "first_interface": 0
           }
         },
-        "hotplug": "usb",
-        "driver": "uvcvideo",
-        "driver_module": "uvcvideo",
-        "drivers": ["uvcvideo"],
-        "driver_modules": ["uvcvideo"],
-        "module_alias": "usb:v04F2pB6EAd6218dcEFdsc02dp01ic0Eisc02ip00in01"
+        "hotplug": "usb"
       }
     ],
     "cpu": [
@@ -1046,7 +890,6 @@
           "its_native_only"
         ],
         "power_management": [""],
-        "bogo": 5606,
         "cache": 12288,
         "units": 16,
         "page_size": 4096,
@@ -1068,8 +911,6 @@
     ],
     "graphics_card": [
       {
-        "index": 32,
-        "attached_to": 0,
         "class_list": ["graphics_card", "pci"],
         "bus_type": {
           "hex": "0004",
@@ -1117,36 +958,17 @@
           "value": 1
         },
         "model": "Intel VGA compatible controller",
-        "sysfs_id": "/devices/pci0000:00/0000:00:02.0",
-        "sysfs_bus_id": "0000:00:02.0",
-        "sysfs_iommu_group_id": 2,
-        "resources": [
-          {
-            "type": "io",
-            "base": 12288,
-            "range": 64,
-            "enabled": true,
-            "access": "read_write"
-          }
-        ],
         "detail": {
           "function": 0,
           "command": 1031,
           "header_type": 0,
           "secondary_bus": 0,
           "prog_if": 0
-        },
-        "driver": "i915",
-        "driver_module": "i915",
-        "drivers": ["i915"],
-        "driver_modules": ["i915"],
-        "module_alias": "pci:v00008086d00009A49sv000017AAsd000022D5bc03sc00i00"
+        }
       }
     ],
     "mouse": [
       {
-        "index": 53,
-        "attached_to": 0,
         "class_list": ["mouse"],
         "bus_type": {
           "hex": "0080",
@@ -1178,26 +1000,9 @@
         },
         "compat_vendor": "",
         "compat_device": "",
-        "model": "TPPS/2 Elan TrackPoint",
-        "unix_device_names": [
-          "/dev/input/by-path/platform-i8042-serio-1-event-mouse",
-          "/dev/input/by-path/platform-i8042-serio-1-mouse",
-          "/dev/input/event8",
-          "/dev/input/mice",
-          "/dev/input/mouse1"
-        ],
-        "unix_device_name2": "/dev/input/mouse1",
-        "driver_info": {
-          "type": "mouse",
-          "db_entry_0": ["explorerps/2", "exps2"],
-          "xf86": "explorerps/2",
-          "gpm": "exps2",
-          "buttons": 3
-        }
+        "model": "TPPS/2 Elan TrackPoint"
       },
       {
-        "index": 54,
-        "attached_to": 0,
         "class_list": ["mouse"],
         "bus_type": {
           "hex": "0080",
@@ -1229,25 +1034,9 @@
         },
         "compat_vendor": "",
         "compat_device": "",
-        "model": "ELAN0672:00 04F3:3187 Mouse",
-        "unix_device_names": [
-          "/dev/input/by-path/pci-0000:00:15.0-platform-i2c_designware.0-mouse",
-          "/dev/input/event9",
-          "/dev/input/mice",
-          "/dev/input/mouse2"
-        ],
-        "unix_device_name2": "/dev/input/mouse2",
-        "driver_info": {
-          "type": "mouse",
-          "db_entry_0": ["explorerps/2", "exps2"],
-          "xf86": "explorerps/2",
-          "gpm": "exps2",
-          "buttons": 2
-        }
+        "model": "ELAN0672:00 04F3:3187 Mouse"
       },
       {
-        "index": 55,
-        "attached_to": 0,
         "class_list": ["mouse"],
         "bus_type": {
           "hex": "0080",
@@ -1279,25 +1068,9 @@
         },
         "compat_vendor": "",
         "compat_device": "",
-        "model": "ELAN0672:00 04F3:3187 Touchpad",
-        "unix_device_names": [
-          "/dev/input/by-path/pci-0000:00:15.0-platform-i2c_designware.0-event-mouse",
-          "/dev/input/event10",
-          "/dev/input/mice",
-          "/dev/input/mouse3"
-        ],
-        "unix_device_name2": "/dev/input/mouse3",
-        "driver_info": {
-          "type": "mouse",
-          "db_entry_0": ["explorerps/2", "exps2"],
-          "xf86": "explorerps/2",
-          "gpm": "exps2",
-          "buttons": 1
-        }
+        "model": "ELAN0672:00 04F3:3187 Touchpad"
       },
       {
-        "index": 66,
-        "attached_to": 0,
         "bus_type": {
           "hex": "0081",
           "name": "serial",
@@ -1320,15 +1093,11 @@
         "device": {
           "hex": "3187",
           "value": 12679
-        },
-        "sysfs_id": "/devices/pci0000:00/0000:00:15.0/i2c_designware.0/i2c-1/i2c-ELAN0672:00/0018:04F3:3187.0002/input/input15",
-        "unix_device_names": ["/dev/input/event10", "/dev/input/ + handler"]
+        }
       }
     ],
     "network_controller": [
       {
-        "index": 20,
-        "attached_to": 0,
         "class_list": ["network_controller", "pci"],
         "bus_type": {
           "hex": "0004",
@@ -1372,28 +1141,17 @@
           "value": 32
         },
         "model": "Intel Network controller",
-        "sysfs_id": "/devices/pci0000:00/0000:00:14.3",
-        "sysfs_bus_id": "0000:00:14.3",
-        "sysfs_iommu_group_id": 11,
-        "unix_device_names": ["wlp0s20f3"],
         "detail": {
           "function": 3,
           "command": 1030,
           "header_type": 0,
           "secondary_bus": 0,
           "prog_if": 0
-        },
-        "driver": "iwlwifi",
-        "driver_module": "iwlwifi",
-        "drivers": ["iwlwifi"],
-        "driver_modules": ["iwlwifi"],
-        "module_alias": "pci:v00008086d0000A0F0sv00008086sd00000070bc02sc80i00"
+        }
       }
     ],
     "pci": [
       {
-        "index": 15,
-        "attached_to": 0,
         "class_list": ["pci", "unknown"],
         "bus_type": {
           "hex": "0004",
@@ -1436,21 +1194,15 @@
           "value": 1
         },
         "model": "Intel System peripheral",
-        "sysfs_id": "/devices/pci0000:00/0000:00:08.0",
-        "sysfs_bus_id": "0000:00:08.0",
-        "sysfs_iommu_group_id": 6,
         "detail": {
           "function": 0,
           "command": 0,
           "header_type": 0,
           "secondary_bus": 0,
           "prog_if": 0
-        },
-        "module_alias": "pci:v00008086d00009A11sv000017AAsd000022D5bc08sc80i00"
+        }
       },
       {
-        "index": 19,
-        "attached_to": 0,
         "class_list": ["pci", "unknown"],
         "bus_type": {
           "hex": "0004",
@@ -1493,25 +1245,15 @@
           "value": 1
         },
         "model": "Intel Signal processing controller",
-        "sysfs_id": "/devices/pci0000:00/0000:00:04.0",
-        "sysfs_bus_id": "0000:00:04.0",
-        "sysfs_iommu_group_id": 4,
         "detail": {
           "function": 0,
           "command": 2,
           "header_type": 0,
           "secondary_bus": 0,
           "prog_if": 0
-        },
-        "driver": "proc_thermal",
-        "driver_module": "processor_thermal_device_pci_legacy",
-        "drivers": ["proc_thermal"],
-        "driver_modules": ["processor_thermal_device_pci_legacy"],
-        "module_alias": "pci:v00008086d00009A03sv000017AAsd000022D5bc11sc80i00"
+        }
       },
       {
-        "index": 21,
-        "attached_to": 0,
         "class_list": ["pci", "unknown"],
         "bus_type": {
           "hex": "0004",
@@ -1554,25 +1296,15 @@
           "value": 32
         },
         "model": "Intel Communication controller",
-        "sysfs_id": "/devices/pci0000:00/0000:00:16.0",
-        "sysfs_bus_id": "0000:00:16.0",
-        "sysfs_iommu_group_id": 13,
         "detail": {
           "function": 0,
           "command": 1030,
           "header_type": 0,
           "secondary_bus": 0,
           "prog_if": 0
-        },
-        "driver": "mei_me",
-        "driver_module": "mei_me",
-        "drivers": ["mei_me"],
-        "driver_modules": ["mei_me"],
-        "module_alias": "pci:v00008086d0000A0E0sv000017AAsd000022D5bc07sc80i00"
+        }
       },
       {
-        "index": 23,
-        "attached_to": 0,
         "class_list": ["pci", "unknown"],
         "bus_type": {
           "hex": "0004",
@@ -1614,25 +1346,15 @@
           "value": 32
         },
         "model": "Intel Serial bus controller",
-        "sysfs_id": "/devices/pci0000:00/0000:00:1f.5",
-        "sysfs_bus_id": "0000:00:1f.5",
-        "sysfs_iommu_group_id": 14,
         "detail": {
           "function": 5,
           "command": 1026,
           "header_type": 0,
           "secondary_bus": 0,
           "prog_if": 0
-        },
-        "driver": "intel-spi",
-        "driver_module": "spi_intel_pci",
-        "drivers": ["intel-spi"],
-        "driver_modules": ["spi_intel_pci"],
-        "module_alias": "pci:v00008086d0000A0A4sv000017AAsd000022D5bc0Csc80i00"
+        }
       },
       {
-        "index": 27,
-        "attached_to": 0,
         "class_list": ["pci", "unknown"],
         "bus_type": {
           "hex": "0004",
@@ -1680,25 +1402,15 @@
           "value": 32
         },
         "model": "Intel Serial controller",
-        "sysfs_id": "/devices/pci0000:00/0000:00:12.0",
-        "sysfs_bus_id": "0000:00:12.0",
-        "sysfs_iommu_group_id": 9,
         "detail": {
           "function": 0,
           "command": 6,
           "header_type": 0,
           "secondary_bus": 0,
           "prog_if": 0
-        },
-        "driver": "intel_ish_ipc",
-        "driver_module": "intel_ish_ipc",
-        "drivers": ["intel_ish_ipc"],
-        "driver_modules": ["intel_ish_ipc"],
-        "module_alias": "pci:v00008086d0000A0FCsv000017AAsd000022D5bc07sc00i00"
+        }
       },
       {
-        "index": 28,
-        "attached_to": 0,
         "class_list": ["pci", "unknown"],
         "bus_type": {
           "hex": "0004",
@@ -1740,25 +1452,15 @@
           "value": 32
         },
         "model": "Intel Serial bus controller",
-        "sysfs_id": "/devices/pci0000:00/0000:00:15.0",
-        "sysfs_bus_id": "0000:00:15.0",
-        "sysfs_iommu_group_id": 12,
         "detail": {
           "function": 0,
           "command": 6,
           "header_type": 0,
           "secondary_bus": 0,
           "prog_if": 0
-        },
-        "driver": "intel-lpss",
-        "driver_module": "intel_lpss_pci",
-        "drivers": ["intel-lpss"],
-        "driver_modules": ["intel_lpss_pci"],
-        "module_alias": "pci:v00008086d0000A0E8sv000017AAsd000022D5bc0Csc80i00"
+        }
       },
       {
-        "index": 30,
-        "attached_to": 0,
         "class_list": ["pci", "unknown"],
         "bus_type": {
           "hex": "0004",
@@ -1801,21 +1503,15 @@
           "value": 32
         },
         "model": "Intel RAM memory",
-        "sysfs_id": "/devices/pci0000:00/0000:00:14.2",
-        "sysfs_bus_id": "0000:00:14.2",
-        "sysfs_iommu_group_id": 10,
         "detail": {
           "function": 2,
           "command": 0,
           "header_type": 0,
           "secondary_bus": 0,
           "prog_if": 0
-        },
-        "module_alias": "pci:v00008086d0000A0EFsv000017AAsd000022D5bc05sc00i00"
+        }
       },
       {
-        "index": 34,
-        "attached_to": 0,
         "class_list": ["pci", "unknown"],
         "bus_type": {
           "hex": "0004",
@@ -1858,34 +1554,15 @@
           "value": 32
         },
         "model": "Intel SMBus",
-        "sysfs_id": "/devices/pci0000:00/0000:00:1f.4",
-        "sysfs_bus_id": "0000:00:1f.4",
-        "sysfs_iommu_group_id": 14,
-        "resources": [
-          {
-            "type": "io",
-            "base": 61344,
-            "range": 32,
-            "enabled": true,
-            "access": "read_write"
-          }
-        ],
         "detail": {
           "function": 4,
           "command": 3,
           "header_type": 0,
           "secondary_bus": 0,
           "prog_if": 0
-        },
-        "driver": "i801_smbus",
-        "driver_module": "i2c_i801",
-        "drivers": ["i801_smbus"],
-        "driver_modules": ["i2c_i801"],
-        "module_alias": "pci:v00008086d0000A0A3sv000017AAsd000022D5bc0Csc05i00"
+        }
       },
       {
-        "index": 36,
-        "attached_to": 0,
         "class_list": ["pci", "unknown"],
         "bus_type": {
           "hex": "0004",
@@ -1928,27 +1605,17 @@
           "value": 1
         },
         "model": "Intel Signal processing controller",
-        "sysfs_id": "/devices/pci0000:00/0000:00:0a.0",
-        "sysfs_bus_id": "0000:00:0a.0",
-        "sysfs_iommu_group_id": 7,
         "detail": {
           "function": 0,
           "command": 2,
           "header_type": 0,
           "secondary_bus": 0,
           "prog_if": 0
-        },
-        "driver": "intel_vsec",
-        "driver_module": "intel_vsec",
-        "drivers": ["intel_vsec"],
-        "driver_modules": ["intel_vsec"],
-        "module_alias": "pci:v00008086d00009A0Dsv000017AAsd000022D5bc11sc80i00"
+        }
       }
     ],
     "sound": [
       {
-        "index": 25,
-        "attached_to": 0,
         "class_list": ["sound", "pci"],
         "bus_type": {
           "hex": "0004",
@@ -1994,27 +1661,17 @@
           "value": 32
         },
         "model": "Intel Multimedia controller",
-        "sysfs_id": "/devices/pci0000:00/0000:00:1f.3",
-        "sysfs_bus_id": "0000:00:1f.3",
-        "sysfs_iommu_group_id": 14,
         "detail": {
           "function": 3,
           "command": 1030,
           "header_type": 0,
           "secondary_bus": 0,
           "prog_if": 128
-        },
-        "driver": "sof-audio-pci-intel-tgl",
-        "driver_module": "snd_sof_pci_intel_tgl",
-        "drivers": ["sof-audio-pci-intel-tgl"],
-        "driver_modules": ["snd_sof_pci_intel_tgl"],
-        "module_alias": "pci:v00008086d0000A0C8sv000017AAsd000022D5bc04sc03i80"
+        }
       }
     ],
     "storage_controller": [
       {
-        "index": 31,
-        "attached_to": 29,
         "class_list": ["storage_controller", "pci"],
         "bus_type": {
           "hex": "0004",
@@ -2055,9 +1712,6 @@
           "value": 20486
         },
         "model": "Mass storage controller",
-        "sysfs_id": "/devices/pci0000:00/0000:00:06.0/0000:04:00.0",
-        "sysfs_bus_id": "0000:04:00.0",
-        "sysfs_iommu_group_id": 15,
         "detail": {
           "function": 0,
           "command": 1031,
@@ -2065,11 +1719,7 @@
           "secondary_bus": 0,
           "prog_if": 2
         },
-        "driver": "nvme",
-        "driver_module": "nvme",
-        "drivers": ["nvme"],
-        "driver_modules": ["nvme"],
-        "module_alias": "pci:v000015B7d00005006sv000015B7sd00005006bc01sc08i02"
+        "driver_modules": ["nvme"]
       }
     ],
     "system": {
@@ -2077,8 +1727,6 @@
     },
     "unknown": [
       {
-        "index": 3,
-        "attached_to": 0,
         "class_list": ["unknown"],
         "base_class": {
           "hex": "0101",
@@ -2090,20 +1738,9 @@
           "name": "FPU",
           "value": 4
         },
-        "model": "FPU",
-        "resources": [
-          {
-            "type": "io",
-            "base": 240,
-            "range": 16,
-            "enabled": true,
-            "access": "read_write"
-          }
-        ]
+        "model": "FPU"
       },
       {
-        "index": 4,
-        "attached_to": 0,
         "class_list": ["unknown"],
         "base_class": {
           "hex": "0008",
@@ -2120,39 +1757,9 @@
           "name": "8237",
           "value": 0
         },
-        "model": "DMA controller",
-        "resources": [
-          {
-            "type": "dma",
-            "base": "0x4",
-            "enabled": true
-          },
-          {
-            "type": "io",
-            "base": 0,
-            "range": 3320,
-            "enabled": true,
-            "access": "read_write"
-          },
-          {
-            "type": "io",
-            "base": 128,
-            "range": 16,
-            "enabled": true,
-            "access": "read_write"
-          },
-          {
-            "type": "io",
-            "base": 192,
-            "range": 32,
-            "enabled": true,
-            "access": "read_write"
-          }
-        ]
+        "model": "DMA controller"
       },
       {
-        "index": 5,
-        "attached_to": 0,
         "class_list": ["unknown"],
         "base_class": {
           "hex": "0008",
@@ -2169,27 +1776,9 @@
           "name": "8259",
           "value": 0
         },
-        "model": "PIC",
-        "resources": [
-          {
-            "type": "io",
-            "base": 160,
-            "range": 2,
-            "enabled": true,
-            "access": "read_write"
-          },
-          {
-            "type": "io",
-            "base": 32,
-            "range": 2,
-            "enabled": true,
-            "access": "read_write"
-          }
-        ]
+        "model": "PIC"
       },
       {
-        "index": 6,
-        "attached_to": 0,
         "class_list": ["unknown"],
         "base_class": {
           "hex": "0009",
@@ -2201,29 +1790,11 @@
           "name": "Keyboard controller",
           "value": 0
         },
-        "model": "Keyboard controller",
-        "resources": [
-          {
-            "type": "io",
-            "base": 100,
-            "range": 1,
-            "enabled": true,
-            "access": "read_write"
-          },
-          {
-            "type": "io",
-            "base": 96,
-            "range": 1,
-            "enabled": true,
-            "access": "read_write"
-          }
-        ]
+        "model": "Keyboard controller"
       }
     ],
     "usb": [
       {
-        "index": 37,
-        "attached_to": 41,
         "class_list": ["usb", "unknown"],
         "bus_type": {
           "hex": "0086",
@@ -2253,18 +1824,6 @@
           "value": 252
         },
         "model": "Unclassified device",
-        "sysfs_id": "/devices/pci0000:00/0000:00:14.0/usb3/3-3/3-3:1.0",
-        "sysfs_bus_id": "3-3:1.0",
-        "resources": [
-          {
-            "type": "baud",
-            "speed": 12000000,
-            "bits": 0,
-            "stop_bits": 0,
-            "parity": 0,
-            "handshake": 0
-          }
-        ],
         "detail": {
           "device_class": {
             "hex": "00ff",
@@ -2291,12 +1850,9 @@
           "interface_number": 0,
           "interface_alternate_setting": 0
         },
-        "hotplug": "usb",
-        "module_alias": "usb:v06CBp00FCd0000dcFFdsc10dpFFicFFisc00ip00in00"
+        "hotplug": "usb"
       },
       {
-        "index": 39,
-        "attached_to": 41,
         "class_list": ["usb", "unknown"],
         "bus_type": {
           "hex": "0086",
@@ -2334,18 +1890,6 @@
         },
         "serial": "0001",
         "model": "Chicony Electronics Integrated Camera",
-        "sysfs_id": "/devices/pci0000:00/0000:00:14.0/usb3/3-4/3-4:1.4",
-        "sysfs_bus_id": "3-4:1.4",
-        "resources": [
-          {
-            "type": "baud",
-            "speed": 480000000,
-            "bits": 0,
-            "stop_bits": 0,
-            "parity": 0,
-            "handshake": 0
-          }
-        ],
         "detail": {
           "device_class": {
             "hex": "00ef",
@@ -2387,14 +1931,11 @@
             "first_interface": 4
           }
         },
-        "hotplug": "usb",
-        "module_alias": "usb:v04F2pB6EAd6218dcEFdsc02dp01icFEisc01ip01in04"
+        "hotplug": "usb"
       }
     ],
     "usb_controller": [
       {
-        "index": 16,
-        "attached_to": 0,
         "class_list": ["usb_controller", "pci"],
         "bus_type": {
           "hex": "0004",
@@ -2441,9 +1982,6 @@
           "value": 1
         },
         "model": "Intel USB Controller",
-        "sysfs_id": "/devices/pci0000:00/0000:00:0d.0",
-        "sysfs_bus_id": "0000:00:0d.0",
-        "sysfs_iommu_group_id": 8,
         "detail": {
           "function": 0,
           "command": 1030,
@@ -2451,15 +1989,9 @@
           "secondary_bus": 0,
           "prog_if": 48
         },
-        "driver": "xhci_hcd",
-        "driver_module": "xhci_pci",
-        "drivers": ["xhci_hcd"],
-        "driver_modules": ["xhci_pci"],
-        "module_alias": "pci:v00008086d00009A13sv000017AAsd000022D5bc0Csc03i30"
+        "driver_modules": ["xhci_pci"]
       },
       {
-        "index": 24,
-        "attached_to": 0,
         "class_list": ["usb_controller", "pci"],
         "bus_type": {
           "hex": "0004",
@@ -2506,9 +2038,6 @@
           "value": 1
         },
         "model": "Intel USB Controller",
-        "sysfs_id": "/devices/pci0000:00/0000:00:0d.3",
-        "sysfs_bus_id": "0000:00:0d.3",
-        "sysfs_iommu_group_id": 8,
         "detail": {
           "function": 3,
           "command": 1031,
@@ -2516,15 +2045,9 @@
           "secondary_bus": 0,
           "prog_if": 64
         },
-        "driver": "thunderbolt",
-        "driver_module": "thunderbolt",
-        "drivers": ["thunderbolt"],
-        "driver_modules": ["thunderbolt"],
-        "module_alias": "pci:v00008086d00009A1Dsv000017AAsd000022D5bc0Csc03i40"
+        "driver_modules": ["thunderbolt"]
       },
       {
-        "index": 33,
-        "attached_to": 0,
         "class_list": ["usb_controller", "pci"],
         "bus_type": {
           "hex": "0004",
@@ -2571,9 +2094,6 @@
           "value": 32
         },
         "model": "Intel USB Controller",
-        "sysfs_id": "/devices/pci0000:00/0000:00:14.0",
-        "sysfs_bus_id": "0000:00:14.0",
-        "sysfs_iommu_group_id": 10,
         "detail": {
           "function": 0,
           "command": 1030,
@@ -2581,15 +2101,9 @@
           "secondary_bus": 0,
           "prog_if": 48
         },
-        "driver": "xhci_hcd",
-        "driver_module": "xhci_pci",
-        "drivers": ["xhci_hcd"],
-        "driver_modules": ["xhci_pci"],
-        "module_alias": "pci:v00008086d0000A0EDsv000017AAsd000022D5bc0Csc03i30"
+        "driver_modules": ["xhci_pci"]
       },
       {
-        "index": 35,
-        "attached_to": 0,
         "class_list": ["usb_controller", "pci"],
         "bus_type": {
           "hex": "0004",
@@ -2636,9 +2150,6 @@
           "value": 1
         },
         "model": "Intel USB Controller",
-        "sysfs_id": "/devices/pci0000:00/0000:00:0d.2",
-        "sysfs_bus_id": "0000:00:0d.2",
-        "sysfs_iommu_group_id": 8,
         "detail": {
           "function": 2,
           "command": 1031,
@@ -2646,11 +2157,7 @@
           "secondary_bus": 0,
           "prog_if": 64
         },
-        "driver": "thunderbolt",
-        "driver_module": "thunderbolt",
-        "drivers": ["thunderbolt"],
-        "driver_modules": ["thunderbolt"],
-        "module_alias": "pci:v00008086d00009A1Bsv000017AAsd000022D5bc0Csc03i40"
+        "driver_modules": ["thunderbolt"]
       }
     ]
   },
